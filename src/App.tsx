@@ -22,7 +22,7 @@ function App() {
         </GrammarlyEditorPlugin>
         
         <div className="wordCount">
-          <p>{wordCount} words</p>
+          { wordCount > 1 && (<p>{wordCount} words</p>)}
         </div>
       </section>
     </div>
