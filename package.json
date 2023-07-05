@@ -2,6 +2,7 @@
   "name": "terminus",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://ishuah.github.io/terminus",
   "dependencies": {
     "@grammarly/editor-sdk-react": "^2.3.17",
     "@testing-library/jest-dom": "^5.16.5",
