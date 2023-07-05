@@ -20,7 +20,7 @@
   flex-direction: column;
   align-items: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: black;
 }
 
 .App-main textarea {
@@ -33,6 +33,14 @@
   font-size: calc(8px + 2vmin);
   font-family: 'Lora', serif;
   margin: 2vh;
+}
+
+.wordCount {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  margin: 3vh;
+  font-size: calc(4px + 2vmin);
 }
 
 grammarly-editor-plugin {
