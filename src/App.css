@@ -13,15 +13,30 @@
   }
 }
 
-.App-header {
-  background-color: #282c34;
+.App-main {
+  background-color: #FDFDFD;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
   font-size: calc(10px + 2vmin);
   color: white;
+}
+
+.App-main textarea {
+  outline: none;
+  resize: none;
+  border: none;
+  background-color: #FDFDFD;
+  width: 100%;
+  height: 90vh;
+  font-size: calc(8px + 2vmin);
+  font-family: 'Lora', serif;
+  margin: 2vh;
+}
+
+grammarly-editor-plugin {
+  width: 50%;
 }
 
 .App-link {
